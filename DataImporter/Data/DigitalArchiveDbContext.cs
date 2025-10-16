@@ -13,6 +13,6 @@ public class DigitalArchiveDbContext : DbContext
 
     protected override void OnConfiguring(DbContextOptionsBuilder optionsBuilder)
     {
-        optionsBuilder.UseSqlite("Data Source=DigitalArchive.db");
+        optionsBuilder.UseSqlServer("Server=localhost;Database=DigitalArchive;User Id=sa;Password=Y@sin091222910522;TrustServerCertificate=True;");
     }
 }
